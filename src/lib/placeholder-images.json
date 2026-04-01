@@ -1,0 +1,136 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract gradient background for hero section",
+      "imageUrl": "https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGdyYWRpZW50fGVufDB8fHx8MTc2MDgyNjAyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract gradient"
+    },
+    {
+      "id": "product-1",
+      "description": "Modern smartphone on a desk",
+      "imageUrl": "https://images.unsplash.com/photo-1716062722805-09a15e2c9e1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzbWFydHBob25lJTIwZGV2aWNlfGVufDB8fHx8MTc2MDg3OTI3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartphone device"
+    },
+    {
+      "id": "product-1-gallery-1",
+      "description": "Back view of a modern smartphone",
+      "imageUrl": "https://images.unsplash.com/photo-1598327105553-761a638b812f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzbWFydHBob25lJTIwYmFja3xlbnwwfHx8fDE3NjA5NzE5OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartphone back"
+    },
+    {
+      "id": "product-1-gallery-2",
+      "description": "Close up of a smartphone screen",
+      "imageUrl": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbWFydHBob25lJTIwc2NyZWVufGVufDB8fHx8MTc2MDk3MjAwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartphone screen"
+    },
+    {
+      "id": "product-2",
+      "description": "A pair of wireless over-ear headphones",
+      "imageUrl": "https://images.unsplash.com/photo-1619296794093-3df1ae6819a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2lyZWxlc3MlMjBoZWFkcGhvbmVzfGVufDB8fHx8MTc2MDg2MDkwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "product-2-gallery-1",
+      "description": "Headphones on a stand",
+      "imageUrl": "https://images.unsplash.com/photo-1618395275895-716441a5400a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoZWFkcGhvbmVzJTIwc3RhbmR8ZW58MHx8fHwxNzYwOTcyMDMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones stand"
+    },
+    {
+      "id": "product-2-gallery-2",
+      "description": "Person wearing headphones",
+      "imageUrl": "https://images.unsplash.com/photo-1585298723682-71155614e1b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoZWFkcGhvbmVzJTIwbGlmZXN0eWxlfGVufDB8fHx8MTc2MDk3MjA0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones lifestyle"
+    },
+    {
+      "id": "product-3",
+      "description": "A stylish and thin laptop computer",
+      "imageUrl": "https://images.unsplash.com/photo-1542393545-10f5cde2c810?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsYXB0b3AlMjBjb21wdXRlcnxlbnwwfHx8fDE3NjA4NjcxMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop computer"
+    },
+    {
+      "id": "product-3-gallery-1",
+      "description": "Laptop open on a desk",
+      "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsYXB0b3AlMjBkZXNrfGVufDB8fHx8MTc2MDk3MjA4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop desk"
+    },
+    {
+      "id": "product-3-gallery-2",
+      "description": "Person using a laptop",
+      "imageUrl": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYXB0b3AlMjB1c2VyfGVufDB8fHx8MTc2MDk3MjA5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop user"
+    },
+    {
+      "id": "product-4",
+      "description": "A modern smart watch with a colorful display",
+      "imageUrl": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWFydCUyMHdhdGNofGVufDB8fHx8MTc2MDg0NTgzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart watch"
+    },
+    {
+      "id": "product-4-gallery-1",
+      "description": "Smart watch on a wrist",
+      "imageUrl": "https://images.unsplash.com/photo-1544117519-31a4b7192271?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzbWFydCUyMHdhdGNoJTIwd3Jpc3R8ZW58MHx8fHwxNzYwOTcyMTEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch wrist"
+    },
+    {
+      "id": "product-4-gallery-2",
+      "description": "Close up of a smart watch face",
+      "imageUrl": "https://images.unsplash.com/photo-1508685096489-7f7d1611e30e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWFydCUyMHdhdGNoJTIwZmFjZXxlbnwwfHx8fDE3NjA5NzIxMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch face"
+    },
+    {
+      "id": "product-5",
+      "description": "A professional digital camera with a large lens",
+      "imageUrl": "https://images.unsplash.com/photo-1590292339438-5fc3be7fca9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGlnaXRhbCUyMGNhbWVyYXxlbnwwfHx8fDE3NjA4NjcxNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital camera"
+    },
+    {
+      "id": "product-5-gallery-1",
+      "description": "Camera held by a photographer",
+      "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwaG90b2dyYXBoZXJ8ZW58MHx8fHwxNzYwOTcyMTU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "photographer camera"
+    },
+    {
+      "id": "product-5-gallery-2",
+      "description": "Different camera lenses",
+      "imageUrl": "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYW1lcmElMjBsZW5zZXN8ZW58MHx8fHwxNzYwOTcyMTY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "camera lenses"
+    },
+    {
+      "id": "product-6",
+      "description": "A gaming console with controller",
+      "imageUrl": "https://images.unsplash.com/photo-1593118247619-e2d6f056869e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnYW1pbmclMjBjb25zb2xlfGVufDB8fHx8MTc2MDg0OTc2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gaming console"
+    },
+    {
+      "id": "product-6-gallery-1",
+      "description": "Close up of a gaming controller",
+      "imageUrl": "https://images.unsplash.com/photo-1605901309584-818e5236a83c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnYW1pbmclMjBjb250cm9sbGVyfGVufDB8fHx8fDE3NjA5NzIxOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gaming controller"
+    },
+    {
+      "id": "product-6-gallery-2",
+      "description": "Person playing a video game",
+      "imageUrl": "https://images.unsplash.com/photo-1542751371-22ac5b516702?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnYW1pbmd8ZW58MHx8fHwxNzYwOTcyMjA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person gaming"
+    },
+    {
+      "id": "logo-amazon",
+      "description": "Amazon logo",
+      "imageUrl": "https://images.unsplash.com/photo-1523474253046-8cd2748b5fd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbWF6b24lMjBsb2dvfGVufDB8fHx8MTc2MDg2NDAzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "amazon logo"
+    },
+    {
+      "id": "logo-flipkart",
+      "description": "Flipkart logo",
+      "imageUrl": "https://images.unsplash.com/photo-1571389244715-21e0e1a94bcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmbGlwa2FydCUyMGxvZ298ZW58MHx8fHwxNzYwODk2Njk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flipkart logo"
+    },
+    {
+      "id": "logo-croma",
+      "description": "Croma logo",
+      "imageUrl": "https://images.unsplash.com/photo-1637489981573-e45e9297cb21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcm9tYSUyMGxvZ298ZW58MHx8fHwxNzYwODk2Njk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "croma logo"
+    }
+  ]
+}

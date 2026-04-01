@@ -1,0 +1,137 @@
+{
+  "entities": {
+    "UserProfile": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "UserProfile",
+      "type": "object",
+      "description": "Represents a user's profile information, preferences, and activity within the DealCompass application.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the UserProfile entity (Firebase UID)."
+        },
+        "name": {
+          "type": "string",
+          "description": "The user's full name."
+        },
+        "email": {
+          "type": "string",
+          "description": "The user's email address.",
+          "format": "email"
+        },
+        "photoURL": {
+          "type": "string",
+          "description": "URL to the user's profile picture."
+        },
+        "preferences": {
+          "type": "string",
+          "description": "A JSON string storing user-specific preferences."
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Timestamp indicating when the user profile was created.",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "Timestamp indicating when the user profile was last updated.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "email",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ProductOffer": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "ProductOffer",
+      "type": "object",
+      "description": "Represents a specific product offer from a store.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the ProductOffer entity."
+        },
+        "name": {
+          "type": "string",
+          "description": "The name of the product being offered."
+        },
+        "description": {
+          "type": "string",
+          "description": "A detailed description of the product."
+        },
+        "category": {
+          "type": "string",
+          "description": "The product category (e.g., Electronics, Audio, Appliances)."
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "URL to the main image of the product.",
+          "format": "uri"
+        },
+        "price": {
+          "type": "number",
+          "description": "The current price of the product."
+        },
+        "currency": {
+          "type": "string",
+          "description": "The currency code (e.g., 'INR')."
+        },
+        "store": {
+          "type": "string",
+          "description": "The name of the store offering this product."
+        },
+        "url": {
+          "type": "string",
+          "description": "Direct URL to the product's page.",
+          "format": "uri"
+        },
+        "lastUpdatedAt": {
+          "type": "string",
+          "description": "Timestamp when this offer was last updated.",
+          "format": "date-time"
+        },
+        "availabilityStatus": {
+          "type": "string",
+          "description": "The current availability status (e.g., In Stock)."
+        },
+        "isBestDeal": {
+          "type": "boolean",
+          "description": "Whether this is marked as the best deal available."
+        },
+        "specifications": {
+          "type": "object",
+          "description": "Technical specifications as key-value pairs."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "description",
+        "imageUrl",
+        "price",
+        "store"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "google.com"
+    ]
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "User profile data."
+    },
+    "/product_offers/{offerId}": {
+      "schema": "ProductOffer",
+      "description": "Live product offers and catalog data."
+    }
+  }
+}

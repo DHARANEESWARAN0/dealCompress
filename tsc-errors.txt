@@ -1,0 +1,15 @@
+src/ai/dev.ts(2,24): error TS2307: Cannot find module 'dotenv' or its corresponding type declarations.
+src/components/rides/ride-map.tsx(5,24): error TS2307: Cannot find module '@googlemaps/js-api-loader' or its corresponding type declarations.
+src/components/rides/ride-map.tsx(53,15): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/rides/ride-map.tsx(67,27): error TS2339: Property 'google' does not exist on type 'Window & typeof globalThis'.
+src/components/rides/ride-map.tsx(101,10): error TS7006: Parameter 'result' implicitly has an 'any' type.
+src/components/rides/ride-map.tsx(101,18): error TS7006: Parameter 'status' implicitly has an 'any' type.
+src/components/ui/calendar.tsx(57,9): error TS2353: Object literal may only specify known properties, and 'IconLeft' does not exist in type 'Partial<CustomComponents>'.
+src/components/ui/calendar.tsx(57,22): error TS7031: Binding element 'className' implicitly has an 'any' type.
+src/components/ui/calendar.tsx(60,23): error TS7031: Binding element 'className' implicitly has an 'any' type.
+src/components/ui/carousel.tsx(6,8): error TS2307: Cannot find module 'embla-carousel-react' or its corresponding type declarations.
+src/components/ui/chart.tsx(4,36): error TS2307: Cannot find module 'recharts' or its corresponding type declarations.
+src/components/ui/chart.tsx(188,25): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/components/ui/chart.tsx(188,31): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/components/ui/chart.tsx(288,23): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/components/ui/command.tsx(5,45): error TS2307: Cannot find module 'cmdk' or its corresponding type declarations.
